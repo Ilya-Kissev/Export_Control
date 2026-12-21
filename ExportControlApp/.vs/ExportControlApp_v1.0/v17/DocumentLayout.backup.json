@@ -1,0 +1,315 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\directoriesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|solutionrelative:directoriesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\checkeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|solutionrelative:checkeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|c:\\\u0432\u043E\u043B\u0433\u0443\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u043D\u0438\u0440\\exportcontrolapp_v2.4.3\\filterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|solutionrelative:filterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\filterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|solutionrelative:filterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\commissioneditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|solutionrelative:commissioneditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\materialeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|solutionrelative:materialeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\generatedocsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|solutionrelative:generatedocsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|solutionrelative:databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|solutionrelative:mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\relateddataform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|solutionrelative:relateddataform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\printdocsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|solutionrelative:printdocsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\settingsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|solutionrelative:settingsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\mainform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|solutionrelative:mainform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{366D3356-7AFF-4870-99C4-AC58B6063A84}|ExportControlApp_v1.0.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 17,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SettingsForm.cs",
+              "DocumentMoniker": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\SettingsForm.cs",
+              "RelativeDocumentMoniker": "SettingsForm.cs",
+              "ToolTip": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\SettingsForm.cs",
+              "RelativeToolTip": "SettingsForm.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T10:05:35.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PrintDocsForm.cs",
+              "DocumentMoniker": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\PrintDocsForm.cs",
+              "RelativeDocumentMoniker": "PrintDocsForm.cs",
+              "ToolTip": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\PrintDocsForm.cs",
+              "RelativeToolTip": "PrintDocsForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T10:00:45.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GenerateDocsForm.cs",
+              "DocumentMoniker": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\GenerateDocsForm.cs",
+              "RelativeDocumentMoniker": "GenerateDocsForm.cs",
+              "ToolTip": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\GenerateDocsForm.cs",
+              "RelativeToolTip": "GenerateDocsForm.cs",
+              "ViewState": "AgIAAF8CAAAAAAAAAAAqwHACAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T17:07:32.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CommissionEditForm.cs",
+              "DocumentMoniker": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\CommissionEditForm.cs",
+              "RelativeDocumentMoniker": "CommissionEditForm.cs",
+              "ToolTip": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\CommissionEditForm.cs",
+              "RelativeToolTip": "CommissionEditForm.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwEMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T10:06:38.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwMMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T09:49:38.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FilterForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\FilterForm.cs",
+              "RelativeDocumentMoniker": "FilterForm.cs",
+              "ToolTip": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\FilterForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "FilterForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T13:36:31.797Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "MainForm.Designer.cs",
+              "ToolTip": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\MainForm.Designer.cs",
+              "RelativeToolTip": "MainForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T09:49:37.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MaterialEditForm.cs",
+              "DocumentMoniker": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\MaterialEditForm.cs",
+              "RelativeDocumentMoniker": "MaterialEditForm.cs",
+              "ToolTip": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\MaterialEditForm.cs",
+              "RelativeToolTip": "MaterialEditForm.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAcwEgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T18:22:21.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FilterForm.cs",
+              "DocumentMoniker": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\FilterForm.cs",
+              "RelativeDocumentMoniker": "FilterForm.cs",
+              "ToolTip": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\FilterForm.cs",
+              "RelativeToolTip": "FilterForm.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAkwEMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T13:39:51.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RelatedDataForm.cs",
+              "DocumentMoniker": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\RelatedDataForm.cs",
+              "RelativeDocumentMoniker": "RelatedDataForm.cs",
+              "ToolTip": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\RelatedDataForm.cs",
+              "RelativeToolTip": "RelatedDataForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T22:07:07.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MainForm.resx",
+              "DocumentMoniker": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\MainForm.resx",
+              "RelativeDocumentMoniker": "MainForm.resx",
+              "ToolTip": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\MainForm.resx",
+              "RelativeToolTip": "MainForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-03-31T09:49:37.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "DatabaseHelper.cs",
+              "ToolTip": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\DatabaseHelper.cs",
+              "RelativeToolTip": "DatabaseHelper.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwEAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T09:06:19.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T09:02:56.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\LoginForm.cs",
+              "RelativeToolTip": "LoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T14:01:33.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.2\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\ExportControlApp_v2.4.2\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T13:56:40.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DirectoriesForm.cs",
+              "DocumentMoniker": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\DirectoriesForm.cs",
+              "RelativeDocumentMoniker": "DirectoriesForm.cs",
+              "ToolTip": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\DirectoriesForm.cs",
+              "RelativeToolTip": "DirectoriesForm.cs",
+              "ViewState": "AgIAAPQBAAAAAAAAAAAAwPsBAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T22:07:33.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CheckEditForm.cs",
+              "DocumentMoniker": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\CheckEditForm.cs",
+              "RelativeDocumentMoniker": "CheckEditForm.cs",
+              "ToolTip": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\CheckEditForm.cs",
+              "RelativeToolTip": "CheckEditForm.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAgwGMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T17:12:00.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.3\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "C:\\\u0412\u043E\u043B\u0413\u0423\\3 \u043A\u0443\u0440\u0441\\6 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u041D\u0418\u0420\\ExportControlApp_v2.4.2\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\ExportControlApp_v2.4.2\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T13:50:59.959Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

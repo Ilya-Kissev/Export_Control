@@ -1,0 +1,167 @@
+﻿using System;
+using System.Drawing;
+using System.Windows.Forms;
+
+namespace ExportControlApp_v1._0
+{
+    partial class SettingsForm
+    {
+        private System.ComponentModel.IContainer components = null;
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && components != null)
+                components.Dispose();
+            base.Dispose(disposing);
+        }
+
+        private ListBox lbNavigation;
+        private Panel panelContent;
+        private Panel panelAccount;
+        private Label lblTitleAccount;
+        private Label lblUserLoginTitleAccount;
+        private Label lblUserLoginAccount;
+        private Label lblUserFioTitleAccount;
+        private Label lblUserFioAccount;
+        private Button btnLogoutAccount;
+        private Panel panelApp;
+        private Label lblTitleApp;
+        private Label lblResApp;
+        private ComboBox cmbResApp;
+        private Label lblScaleApp;
+        private ComboBox cmbScaleApp;
+        private Label lblThemeApp;
+        private ComboBox cmbThemeApp;
+        private Button btnApplyApp;
+        private void InitializeComponent()
+        {
+            this.SuspendLayout();
+            this.lbNavigation = new ListBox();
+            this.panelContent = new Panel();
+            this.panelAccount = new Panel();
+            this.lblTitleAccount = new Label();
+            this.lblUserLoginTitleAccount = new Label();
+            this.lblUserLoginAccount = new Label();
+            this.lblUserFioTitleAccount = new Label();
+            this.lblUserFioAccount = new Label();
+            this.btnLogoutAccount = new Button();
+            this.panelApp = new Panel();
+            this.lblTitleApp = new Label();
+            this.lblResApp = new Label();
+            this.cmbResApp = new ComboBox();
+            this.lblScaleApp = new Label();
+            this.cmbScaleApp = new ComboBox();
+            this.lblThemeApp = new Label();
+            this.cmbThemeApp = new ComboBox();
+            this.btnApplyApp = new Button();
+            this.Text = "Настройки системы";
+            this.Width = 600;
+            this.Height = 400;
+            this.StartPosition = FormStartPosition.CenterParent;
+            this.FormBorderStyle = FormBorderStyle.FixedDialog;
+            this.MaximizeBox = false;
+            this.lbNavigation.Name = "lbNavigation";
+            this.lbNavigation.Dock = DockStyle.Left;
+            this.lbNavigation.Width = 180;
+            this.lbNavigation.Font = new Font("Arial", 10);
+            this.lbNavigation.Items.Add("Настройки аккаунта");
+            this.panelContent.Name = "panelContent";
+            this.panelContent.Dock = DockStyle.Fill;
+            this.panelContent.Padding = new Padding(15);
+            this.Controls.Add(this.panelContent);
+            this.Controls.Add(this.lbNavigation);
+            this.panelAccount.Name = "panelAccount";
+            this.panelAccount.Dock = DockStyle.Fill;
+            this.lblTitleAccount.Name = "lblTitleAccount";
+            this.lblTitleAccount.Text = "Учетная запись текущего сеанса";
+            this.lblTitleAccount.Font = new Font("Arial", 12, FontStyle.Bold);
+            this.lblTitleAccount.Top = 10;
+            this.lblTitleAccount.Width = 350;
+            this.lblUserLoginTitleAccount.Name = "lblUserLoginTitleAccount";
+            this.lblUserLoginTitleAccount.Text = "Имя пользователя (Логин):";
+            this.lblUserLoginTitleAccount.Top = 50;
+            this.lblUserLoginTitleAccount.Width = 200;
+            this.lblUserLoginTitleAccount.Font = new Font("Arial", 9, FontStyle.Underline);
+            this.lblUserLoginAccount.Name = "lblUserLoginAccount";
+            this.lblUserLoginAccount.Top = 70;
+            this.lblUserLoginAccount.Width = 300;
+            this.lblUserLoginAccount.Font = new Font("Arial", 10, FontStyle.Bold);
+            this.lblUserLoginAccount.ForeColor = Color.Navy;
+            this.lblUserFioTitleAccount.Name = "lblUserFioTitleAccount";
+            this.lblUserFioTitleAccount.Text = "Роль/ФИО в системе:";
+            this.lblUserFioTitleAccount.Top = 110;
+            this.lblUserFioTitleAccount.Width = 200;
+            this.lblUserFioTitleAccount.Font = new Font("Arial", 9, FontStyle.Underline);
+            this.lblUserFioAccount.Name = "lblUserFioAccount";
+            this.lblUserFioAccount.Top = 130;
+            this.lblUserFioAccount.Width = 300;
+            this.lblUserFioAccount.Font = new Font("Arial", 10);
+            this.btnLogoutAccount.Name = "btnLogoutAccount";
+            this.btnLogoutAccount.Text = "Выйти из системы";
+            this.btnLogoutAccount.Left = 0;
+            this.btnLogoutAccount.Top = 250;
+            this.btnLogoutAccount.Width = 180;
+            this.btnLogoutAccount.Height = 35;
+            this.btnLogoutAccount.BackColor = Color.MistyRose;
+            this.btnLogoutAccount.FlatStyle = FlatStyle.Flat;
+            this.panelAccount.Controls.AddRange(new Control[] { this.lblTitleAccount, this.lblUserLoginTitleAccount, this.lblUserLoginAccount, this.lblUserFioTitleAccount, this.lblUserFioAccount, this.btnLogoutAccount });
+            this.panelApp.Name = "panelApp";
+            this.panelApp.Dock = DockStyle.Fill;
+            this.lblTitleApp.Name = "lblTitleApp";
+            this.lblTitleApp.Text = "Параметры интерфейса приложения";
+            this.lblTitleApp.Font = new Font("Arial", 12, FontStyle.Bold);
+            this.lblTitleApp.Top = 10;
+            this.lblTitleApp.Width = 350;
+            this.lblResApp.Name = "lblResApp";
+            this.lblResApp.Text = "Разрешение экрана:";
+            this.lblResApp.Top = 50;
+            this.lblResApp.Width = 150;
+            this.cmbResApp.Name = "cmbResApp";
+            this.cmbResApp.Left = 160;
+            this.cmbResApp.Top = 48;
+            this.cmbResApp.Width = 180;
+            this.cmbResApp.DropDownStyle = ComboBoxStyle.DropDownList;
+            this.cmbResApp.Items.AddRange(new string[] { "Автоматическое (По умолчанию)", "1920x1080", "1280x720", "1024x768" });
+            this.cmbResApp.SelectedIndex = 0;
+            this.lblScaleApp.Name = "lblScaleApp";
+            this.lblScaleApp.Text = "Масштабирование элементов:";
+            this.lblScaleApp.Top = 90;
+            this.lblScaleApp.Width = 150;
+            this.cmbScaleApp.Name = "cmbScaleApp";
+            this.cmbScaleApp.Left = 160;
+            this.cmbScaleApp.Top = 88;
+            this.cmbScaleApp.Width = 180;
+            this.cmbScaleApp.DropDownStyle = ComboBoxStyle.DropDownList;
+            this.cmbScaleApp.Items.AddRange(new string[] { "100%", "125%", "150%" });
+            this.cmbScaleApp.SelectedIndex = 0;
+            this.lblThemeApp.Name = "lblThemeApp";
+            this.lblThemeApp.Text = "Цветовая тема:";
+            this.lblThemeApp.Top = 130;
+            this.lblThemeApp.Width = 150;
+            this.cmbThemeApp.Name = "cmbThemeApp";
+            this.cmbThemeApp.Left = 160;
+            this.cmbThemeApp.Top = 128;
+            this.cmbThemeApp.Width = 180;
+            this.cmbThemeApp.DropDownStyle = ComboBoxStyle.DropDownList;
+            this.cmbThemeApp.Items.AddRange(new string[] { "Светлая классическая", "Тёмная контрастная" });
+            this.cmbThemeApp.SelectedIndex = 0;
+            this.btnApplyApp.Name = "btnApplyApp";
+            this.btnApplyApp.Text = "Применить изменения";
+            this.btnApplyApp.Left = 160;
+            this.btnApplyApp.Top = 200;
+            this.btnApplyApp.Width = 180;
+            this.btnApplyApp.Height = 30;
+            this.panelApp.Controls.AddRange(new Control[] { this.lblTitleApp, this.lblResApp, this.cmbResApp, this.lblScaleApp, this.cmbScaleApp, this.lblThemeApp, this.cmbThemeApp, this.btnApplyApp });
+            this.lbNavigation.SelectedIndexChanged += new System.EventHandler(this.LbNavigation_SelectedIndexChanged);
+            this.btnLogoutAccount.Click += new System.EventHandler(this.BtnLogout_Click);
+            this.btnApplyApp.Click += new System.EventHandler(this.btnApplyApp_Click0);
+            this.panelContent.Controls.Add(this.panelApp);
+            this.panelContent.Controls.Add(this.panelAccount);
+            this.panelApp.Visible = false;
+            this.Name = "SettingsForm";
+            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            this.ResumeLayout(false);
+            this.PerformLayout();
+        }
+    }
+}

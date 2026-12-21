@@ -1,0 +1,1236 @@
+[
+  {
+    "key": "sql.3dd8da2c4d8d5438c609360903f7fdc2640781676d16f95e5a763ed3f5919db4",
+    "sql": "SELECT material_id, CONCAT('[ID: ', material_id, '] ', heading) as display FROM materials",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "documents.generate",
+      "ec.view",
+      "materials.view",
+      "vkek.view"
+    ],
+    "parameters": [],
+    "sources": [
+      "CheckEditForm.cs",
+      "CommissionEditForm.cs",
+      "GenerateDocsForm.cs"
+    ]
+  },
+  {
+    "key": "sql.7da5775d5a3ef515e8567e9a79ebdeffdc37beb09115858559b8a1edc3c4c21d",
+    "sql": "SELECT * FROM ec_check WHERE ec_check_id = @id",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "ec.view"
+    ],
+    "parameters": [
+      "id"
+    ],
+    "sources": [
+      "CheckEditForm.cs"
+    ]
+  },
+  {
+    "key": "sql.990e2d325c17c41710bf9fa03dd38f8b5e8b3779dafc1d860fcab978a62cd4c6",
+    "sql": "SELECT * FROM vkek_check WHERE vkek_check_id = @id",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "vkek.view"
+    ],
+    "parameters": [
+      "id"
+    ],
+    "sources": [
+      "CheckEditForm.cs"
+    ]
+  },
+  {
+    "key": "sql.fea1fc13e7002dcdcdc06d344d77ecc6a907c969ebe6e94dc8b954a489c79801",
+    "sql": "SELECT ec_check_id, material_id, CONCAT('Проверка ID: ', ec_check_id, ' (Мат. ID: ', material_id, ')') as display FROM ec_check",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "ec.view"
+    ],
+    "parameters": [],
+    "sources": [
+      "CommissionEditForm.cs"
+    ]
+  },
+  {
+    "key": "sql.0c4405771aa71327b6ab5109749b140d148893e2c44862b6a23c186aae68792d",
+    "sql": "SELECT vkek_check_id, material_id, CONCAT('Проверка ID: ', vkek_check_id, ' (Мат. ID: ', material_id, ')') as display FROM vkek_check",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "vkek.view"
+    ],
+    "parameters": [],
+    "sources": [
+      "CommissionEditForm.cs"
+    ]
+  },
+  {
+    "key": "sql.754ba442edf17a7dc227d8850613c04a35448f6aebe0ca947e2f92acb613e6fa",
+    "sql": "SELECT ec_id, name FROM ec_sections",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "directories.view",
+      "ec.view"
+    ],
+    "parameters": [],
+    "sources": [
+      "CommissionEditForm.cs",
+      "DirectoriesForm.cs"
+    ]
+  },
+  {
+    "key": "sql.d833b49133ae34ae8b9a34583aa7770471ad2a148cdc38dd008945eb6704183f",
+    "sql": "SELECT vkek_id, name FROM vkek_groups",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "directories.view",
+      "vkek.view"
+    ],
+    "parameters": [],
+    "sources": [
+      "CommissionEditForm.cs",
+      "DirectoriesForm.cs"
+    ]
+  },
+  {
+    "key": "sql.8122977a610643c29fa7ad98b77fcdc5565a204cb1098386bfad8dbc1220d4ed",
+    "sql": "SELECT * FROM ec_commission WHERE ec_commission_id = @id",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "ec.view"
+    ],
+    "parameters": [
+      "id"
+    ],
+    "sources": [
+      "CommissionEditForm.cs"
+    ]
+  },
+  {
+    "key": "sql.aaed72eda57c82933e042120977138e4043e4d2f844e3ba880ae8b76bcca6775",
+    "sql": "SELECT * FROM vkek_commission WHERE vkek_commission_id = @id",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "vkek.view"
+    ],
+    "parameters": [
+      "id"
+    ],
+    "sources": [
+      "CommissionEditForm.cs"
+    ]
+  },
+  {
+    "key": "sql.019ceafe79a4f6b80457671a3fbe44f6b97052c88cb4a9a8ce427b58460ae649",
+    "sql": "SELECT ec_role_id AS role_id FROM ec_role_in_commission WHERE ec_commission_id = @id",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "ec.view"
+    ],
+    "parameters": [
+      "id"
+    ],
+    "sources": [
+      "CommissionEditForm.cs"
+    ]
+  },
+  {
+    "key": "sql.b20149361567639b0f212921c1707f50a0da2f308e2d2aaaf7ce66a1149a9bca",
+    "sql": "SELECT vkek_role_id AS role_id FROM vkek_role_in_commission WHERE vkek_commission_id = @id",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "vkek.view"
+    ],
+    "parameters": [
+      "id"
+    ],
+    "sources": [
+      "CommissionEditForm.cs"
+    ]
+  },
+  {
+    "key": "sql.e4a88f156dd73137c8fefe04d098a3c496d1df464743c899dd889e9b400b3c09",
+    "sql": "SELECT r.ec_role_id AS role_id, CONCAT(p.surname, ' ', p.name, ' ', p.patronymic, ' (', rt.name, ')') AS display \n                        FROM ec_role r\n                        JOIN natperson_post np ON r.natperson_post_id = np.natperson_post_id\n                        JOIN natural_person p ON np.natperson_id = p.natperson_id\n                        JOIN ec_role_types rt ON r.ec_role_type_id = rt.ec_role_type_id\n                        WHERE r.ec_id = @p_sec_id AND @p_date BETWEEN r.date_start AND COALESCE(r.date_end, '9999-12-31')",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "ec.view"
+    ],
+    "parameters": [
+      "p_date",
+      "p_sec_id"
+    ],
+    "sources": [
+      "CommissionEditForm.cs"
+    ]
+  },
+  {
+    "key": "sql.92e4ab558cb4b64c21f3aa32f52e483c4985c34475f084b6794f2003697e5354",
+    "sql": "SELECT r.vkek_role_id AS role_id, CONCAT(p.surname, ' ', p.name, ' ', p.patronymic, ' (', rt.name, ')') AS display \n                        FROM vkek_role r\n                        JOIN natperson_post np ON r.natperson_post_id = np.natperson_post_id\n                        JOIN natural_person p ON np.natperson_id = p.natperson_id\n                        JOIN vkek_role_types rt ON r.vkek_role_type_id = rt.vkek_role_type_id\n                        WHERE r.vkek_id = @p_sec_id AND @p_date BETWEEN r.date_start AND COALESCE(r.date_end, '9999-12-31')",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "vkek.view"
+    ],
+    "parameters": [
+      "p_date",
+      "p_sec_id"
+    ],
+    "sources": [
+      "CommissionEditForm.cs"
+    ]
+  },
+  {
+    "key": "sql.fefb2db2294d85ee41985a6928b76b6bb51e4f6a0e9e89361dbe15cdbf89f98e",
+    "sql": "SELECT list_id, list_text, date_start, date_end FROM vkek_control_lists ORDER BY date_start DESC",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "directories.view"
+    ],
+    "parameters": [],
+    "sources": [
+      "DirectoriesForm.cs"
+    ]
+  },
+  {
+    "key": "sql.524a66e422a96f0b0dd1515c2cf378900c6c3973010bafd4979405360a4e3bc8",
+    "sql": "SELECT DISTINCT date_start, date_end \n                            FROM ec_role \n                            WHERE ec_id = @p_id \n                            ORDER BY date_start DESC",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "directories.view"
+    ],
+    "parameters": [
+      "p_id"
+    ],
+    "sources": [
+      "DirectoriesForm.cs"
+    ]
+  },
+  {
+    "key": "sql.af4584968983ce27e73508e498fccd188fe512be15df2bd2a197750cf47f5c62",
+    "sql": "SELECT DISTINCT date_start, date_end \n                            FROM vkek_role \n                            WHERE vkek_id = @p_id \n                            ORDER BY date_start DESC",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "directories.view"
+    ],
+    "parameters": [
+      "p_id"
+    ],
+    "sources": [
+      "DirectoriesForm.cs"
+    ]
+  },
+  {
+    "key": "sql.1dea9a0564b25f020426d203f840876b1c7cf74fef048c0fc468401c0b5f38ba",
+    "sql": "SELECT r.ec_role_id AS `ID Роли`, p.surname AS `Фамилия`, p.name AS `Имя`, p.patronymic AS `Отчество`, rt.name AS `Роль`\n                        FROM ec_role r\n                        JOIN natperson_post np ON r.natperson_post_id = np.natperson_post_id\n                        JOIN natural_person p ON np.natperson_id = p.natperson_id\n                        JOIN ec_role_types rt ON r.ec_role_type_id = rt.ec_role_type_id\n                        WHERE r.ec_id = @p_sec_id AND r.date_start = @p_start AND r.date_end <=> @p_end",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "directories.view"
+    ],
+    "parameters": [
+      "p_end",
+      "p_sec_id",
+      "p_start"
+    ],
+    "sources": [
+      "DirectoriesForm.cs"
+    ]
+  },
+  {
+    "key": "sql.0ac003d2aabe139f2bae4090399e6c3898a25619d27808fb43a869680dc2855d",
+    "sql": "SELECT r.vkek_role_id AS `ID Роли`, p.surname AS `Фамилия`, p.name AS `Имя`, p.patronymic AS `Отчество`, rt.name AS `Роль`\n                        FROM vkek_role r\n                        JOIN natperson_post np ON r.natperson_post_id = np.natperson_post_id\n                        JOIN natural_person p ON np.natperson_id = p.natperson_id\n                        JOIN vkek_role_types rt ON r.vkek_role_type_id = rt.vkek_role_type_id\n                        WHERE r.vkek_id = @p_sec_id AND r.date_start = @p_start AND r.date_end <=> @p_end",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "directories.view"
+    ],
+    "parameters": [
+      "p_end",
+      "p_sec_id",
+      "p_start"
+    ],
+    "sources": [
+      "DirectoriesForm.cs"
+    ]
+  },
+  {
+    "key": "sql.435c66f1860a3ef721937a3ace1186b2aa8adbf927bee7472a19f573d523ccda",
+    "sql": "SELECT np.natperson_post_id, CONCAT(p.surname, ' ', p.name, ' — ', post.post_name) AS display\n                                 FROM natperson_post np\n                                 JOIN natural_person p ON np.natperson_id = p.natperson_id\n                                 JOIN post ON np.post_id = post.post_id\n                                 WHERE NOW() BETWEEN np.date_start AND COALESCE(np.date_end, '9999-12-31')",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "directories.view"
+    ],
+    "parameters": [],
+    "sources": [
+      "DirectoriesForm.cs"
+    ]
+  },
+  {
+    "key": "sql.ac0af1111944cc3a51f65c8146e0fe540d672552344229039d18b7ac69be2d8d",
+    "sql": "SELECT ec_role_type_id, name FROM ec_role_types",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "directories.view"
+    ],
+    "parameters": [],
+    "sources": [
+      "DirectoriesForm.cs"
+    ]
+  },
+  {
+    "key": "sql.337cc3181cc7e07bca8018aebcc60e624e39aa9386145843c29fb3b1efd70ac5",
+    "sql": "SELECT vkek_role_type_id, name FROM vkek_role_types",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "directories.view"
+    ],
+    "parameters": [],
+    "sources": [
+      "DirectoriesForm.cs"
+    ]
+  },
+  {
+    "key": "sql.a509a900a3e35ca5b21c158de649d0a41d732c853711dd6985d82cce5c70191b",
+    "sql": "\n                SELECT m.heading, m.additional_authors,\n                (SELECT GROUP_CONCAT(CONCAT(np.surname, ' ', LEFT(np.name, 1), '.', IFNULL(CONCAT(LEFT(np.patronymic, 1), '.'), '')) SEPARATOR ', ')\n                 FROM author_material am\n                 JOIN author a ON am.author_id = a.author_id\n                 JOIN natural_person np ON a.natperson_id = np.natperson_id\n                 WHERE am.material_id = m.material_id) as sys_authors\n                FROM materials m WHERE material_id = @id",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "documents.generate"
+    ],
+    "parameters": [
+      "id"
+    ],
+    "sources": [
+      "GenerateDocsForm.cs"
+    ]
+  },
+  {
+    "key": "sql.898335250c08f50aa9af9fbf046684895dbd4c4802f31515fbf8faf5781984c9",
+    "sql": "SELECT CONCAT(np.surname, ' ', LEFT(np.name, 1), '.', IFNULL(CONCAT(LEFT(np.patronymic, 1), '.'), '')) as fio,\n                                           p.post_name, p.division \n                            FROM natural_person np\n                            JOIN natperson_post npp ON np.natperson_id = npp.natperson_id\n                            JOIN post p ON npp.post_id = p.post_id\n                            WHERE p.post_id = 6 OR p.post_name = 'Проректор' LIMIT 1",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "documents.generate"
+    ],
+    "parameters": [],
+    "sources": [
+      "GenerateDocsForm.cs"
+    ]
+  },
+  {
+    "key": "sql.143699881e74fcb85a88c8a19e2ba84c770eb322eb125f5a2ee0015308078199",
+    "sql": "SELECT vrt.name \n                                          FROM vkek_role vr\n                                          JOIN vkek_role_types vrt ON vr.vkek_role_type_id = vrt.vkek_role_type_id\n                                          JOIN natperson_post npp ON vr.natperson_post_id = npp.natperson_post_id\n                                          WHERE npp.post_id = 6 AND NOW() BETWEEN vr.date_start AND COALESCE(vr.date_end, '9999-12-31')\n                                          LIMIT 1",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "documents.generate"
+    ],
+    "parameters": [],
+    "sources": [
+      "GenerateDocsForm.cs"
+    ]
+  },
+  {
+    "key": "sql.cf6de3aa6a2960af72f43cd9bda0e9c7e0eaf8c881aabb6bc39b961953694b09",
+    "sql": "SELECT ch.date_end, comm.act_number, comm.vkek_commission_id\n                                   FROM vkek_check ch\n                                   JOIN vkek_commission comm ON ch.vkek_check_id = comm.vkek_check_id\n                                   WHERE ch.material_id = @id ORDER BY ch.vkek_check_id DESC LIMIT 1",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "documents.generate"
+    ],
+    "parameters": [
+      "id"
+    ],
+    "sources": [
+      "GenerateDocsForm.cs"
+    ]
+  },
+  {
+    "key": "sql.30e8ff8e7305453a39aa28a60d8470bbdc87efd8116980bea268882462563842",
+    "sql": "SELECT list_text FROM vkek_control_lists \n                                      WHERE date_start <= @dt AND (date_end IS NULL OR date_end >= @dt)\n                                      ORDER BY date_start DESC LIMIT 1",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "documents.generate"
+    ],
+    "parameters": [
+      "dt"
+    ],
+    "sources": [
+      "GenerateDocsForm.cs"
+    ]
+  },
+  {
+    "key": "sql.513850c7b21a305d403822d67fdf70107304c4d94fd4559b02ac045419a2296c",
+    "sql": "SELECT CONCAT(np.surname, ' ', LEFT(np.name, 1), '.', IFNULL(CONCAT(LEFT(np.patronymic, 1), '.'), '')) as fio,\n                                                p.post_name, p.division\n                                         FROM vkek_role_in_commission vrc\n                                         JOIN vkek_role vr ON vrc.vkek_role_id = vr.vkek_role_id\n                                         JOIN natperson_post npp ON vr.natperson_post_id = npp.natperson_post_id\n                                         JOIN natural_person np ON npp.natperson_id = np.natperson_id\n                                         JOIN post p ON npp.post_id = p.post_id\n                                         WHERE vrc.vkek_commission_id = @cid AND vr.vkek_role_type_id = 3\n                                         LIMIT 1",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "documents.generate"
+    ],
+    "parameters": [
+      "cid"
+    ],
+    "sources": [
+      "GenerateDocsForm.cs"
+    ]
+  },
+  {
+    "key": "sql.c44f20348d5231dabac8bacd43d0fcaa2fa1772ed2ad6e9380d39b89449ae3a9",
+    "sql": "SELECT mt.type_name, m.heading, m.additional_authors,\n                                     m.field, m.jname, m.pages, m.fig,\n                              (SELECT GROUP_CONCAT(CONCAT(np.surname, ' ', LEFT(np.name, 1), '.', IFNULL(CONCAT(LEFT(np.patronymic, 1), '.'), '')) SEPARATOR ', ')\n                               FROM author_material am\n                               JOIN author a ON am.author_id = a.author_id\n                               JOIN natural_person np ON a.natperson_id = np.natperson_id\n                               WHERE am.material_id = m.material_id) as sys_authors\n                              FROM materials m\n                              LEFT JOIN material_types mt ON m.material_type_id = mt.material_type_id\n                              WHERE m.material_id = @id",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "documents.generate"
+    ],
+    "parameters": [
+      "id"
+    ],
+    "sources": [
+      "GenerateDocsForm.cs"
+    ]
+  },
+  {
+    "key": "sql.bf0ed1648743d523f9a011d1d264ab5e21c5022f6d3dbd0db11d01aa236ceb0d",
+    "sql": "SELECT ec.ec_commission_id, ec.protocol_number, ec.date,\n            (SELECT GROUP_CONCAT(CONCAT(np.surname, ' ', LEFT(np.name, 1), '.', IFNULL(CONCAT(LEFT(np.patronymic, 1), '.'), '')) SEPARATOR ', ')\n             FROM ec_role_in_commission erc\n             JOIN ec_role er ON erc.ec_role_id = er.ec_role_id\n             JOIN natperson_post npp ON er.natperson_post_id = npp.natperson_post_id\n             JOIN natural_person np ON npp.natperson_id = np.natperson_id\n             WHERE erc.ec_commission_id = ec.ec_commission_id AND er.ec_role_type_id = 3) as experts\n            FROM ec_commission ec \n            WHERE ec.material_id = @id \n            ORDER BY ec.date DESC, ec.ec_commission_id DESC LIMIT 1",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "documents.generate"
+    ],
+    "parameters": [
+      "id"
+    ],
+    "sources": [
+      "GenerateDocsForm.cs"
+    ]
+  },
+  {
+    "key": "sql.a9dbaa6cb58a7b36c0cd9472b9de283c8ca66cb799b4c0f66f2a441d72537d6d",
+    "sql": "SELECT vc.vkek_commission_id, vc.protocol_number, vc.date,\n            (SELECT GROUP_CONCAT(CONCAT(np.surname, ' ', LEFT(np.name, 1), '.', IFNULL(CONCAT(LEFT(np.patronymic, 1), '.'), '')) SEPARATOR ', ')\n             FROM vkek_role_in_commission vrc\n             JOIN vkek_role vr ON vrc.vkek_role_id = vr.vkek_role_id\n             JOIN natperson_post npp ON vr.natperson_post_id = npp.natperson_post_id\n             JOIN natural_person np ON npp.natperson_id = np.natperson_id\n             WHERE vrc.vkek_commission_id = vc.vkek_commission_id AND vr.vkek_role_type_id = 3) as experts\n            FROM vkek_commission vc \n            WHERE vc.material_id = @id \n            ORDER BY vc.date DESC, vc.vkek_commission_id DESC LIMIT 1",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "documents.generate"
+    ],
+    "parameters": [
+      "id"
+    ],
+    "sources": [
+      "GenerateDocsForm.cs"
+    ]
+  },
+  {
+    "key": "sql.51c64777d4af21e92988dc1e7d844c403ae217e7205fa88569784ebdbfbf85b2",
+    "sql": "SELECT CONCAT(np.surname, ' ', LEFT(np.name, 1), '.', IFNULL(CONCAT(LEFT(np.patronymic, 1), '.'), '')) as fio,\n                                           p.post_name, p.division \n                            FROM natural_person np\n                            JOIN natperson_post npp ON np.natperson_id = npp.natperson_id\n                            JOIN post p ON npp.post_id = p.post_id\n                            WHERE p.post_name = 'Проректор' LIMIT 1",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "documents.generate"
+    ],
+    "parameters": [],
+    "sources": [
+      "GenerateDocsForm.cs"
+    ]
+  },
+  {
+    "key": "sql.f06894c480a1e8b5dc12f5f90d50c3574f9fc5f3450d055c1ed561dc3eb2527a",
+    "sql": "SELECT mt.type_name, m.heading, m.additional_authors,\n                      (SELECT GROUP_CONCAT(CONCAT(np.surname, ' ', LEFT(np.name, 1), '.', IFNULL(CONCAT(LEFT(np.patronymic, 1), '.'), '')) SEPARATOR ', ')\n                       FROM author_material am\n                       JOIN author a ON am.author_id = a.author_id\n                       JOIN natural_person np ON a.natperson_id = np.natperson_id\n                       WHERE am.material_id = m.material_id) as sys_authors\n                      FROM materials m\n                      LEFT JOIN material_types mt ON m.material_type_id = mt.material_type_id\n                      WHERE m.material_id = @id",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "documents.generate"
+    ],
+    "parameters": [
+      "id"
+    ],
+    "sources": [
+      "GenerateDocsForm.cs"
+    ]
+  },
+  {
+    "key": "sql.ec1ed1f40e22c0ec260b53c9b800b8dcf5537cb5f4999059fde330456b849d5c",
+    "sql": "SELECT ch.date_start, ch.date_end, ch.result, \n                                 comm.ec_commission_id, sec.name as section_name\n                          FROM ec_check ch\n                          LEFT JOIN ec_commission comm ON ch.ec_check_id = comm.ec_check_id\n                          LEFT JOIN ec_sections sec ON comm.ec_id = sec.ec_id\n                          WHERE ch.material_id = @id ORDER BY ch.date_start DESC LIMIT 1",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "documents.generate"
+    ],
+    "parameters": [
+      "id"
+    ],
+    "sources": [
+      "GenerateDocsForm.cs"
+    ]
+  },
+  {
+    "key": "sql.d8ecd2fb815d403574b796d9d22ce5a3ff9253ad600d323249761d3cb83a179f",
+    "sql": "SELECT ert.name as role_name, ert.ec_role_type_id,\n                                  CONCAT(np.surname, ' ', LEFT(np.name, 1), '.', IFNULL(CONCAT(LEFT(np.patronymic, 1), '.'), '')) as fio\n                                  FROM ec_role_in_commission erc\n                                  JOIN ec_role er ON erc.ec_role_id = er.ec_role_id\n                                  JOIN ec_role_types ert ON er.ec_role_type_id = ert.ec_role_type_id\n                                  JOIN natperson_post npp ON er.natperson_post_id = npp.natperson_post_id\n                                  JOIN natural_person np ON npp.natperson_id = np.natperson_id\n                                  WHERE erc.ec_commission_id = @cid",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "documents.generate"
+    ],
+    "parameters": [
+      "cid"
+    ],
+    "sources": [
+      "GenerateDocsForm.cs"
+    ]
+  },
+  {
+    "key": "sql.c0e29f39fb8f33084f6f4b6e168bf87ec5c46a10f94544af299a4a4998e4bd67",
+    "sql": "SELECT ch.result, comm.vkek_commission_id\n                            FROM vkek_check ch\n                            LEFT JOIN vkek_commission comm ON ch.vkek_check_id = comm.vkek_check_id\n                            WHERE ch.material_id = @id ORDER BY ch.vkek_check_id DESC LIMIT 1",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "documents.generate"
+    ],
+    "parameters": [
+      "id"
+    ],
+    "sources": [
+      "GenerateDocsForm.cs"
+    ]
+  },
+  {
+    "key": "sql.baff1d6f416ffc882019bb3a5e132f203e522d69ff0a76494f92c1c00002b0ce",
+    "sql": "SELECT vrt.name as role_name, vrt.vkek_role_type_id,\n                                    CONCAT(np.surname, ' ', LEFT(np.name, 1), '.', IFNULL(CONCAT(LEFT(np.patronymic, 1), '.'), '')) as fio\n                                    FROM vkek_role_in_commission vrc\n                                    JOIN vkek_role vr ON vrc.vkek_role_id = vr.vkek_role_id\n                                    JOIN vkek_role_types vrt ON vr.vkek_role_type_id = vrt.vkek_role_type_id\n                                    JOIN natperson_post npp ON vr.natperson_post_id = npp.natperson_post_id\n                                    JOIN natural_person np ON npp.natperson_id = np.natperson_id\n                                    WHERE vrc.vkek_commission_id = @cid",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "documents.generate"
+    ],
+    "parameters": [
+      "cid"
+    ],
+    "sources": [
+      "GenerateDocsForm.cs"
+    ]
+  },
+  {
+    "key": "sql.3afd092efea097bb6c536683c648149333182f212a055935d49655b91b5c3313",
+    "sql": "SELECT material_type_id, type_name FROM material_types",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "materials.view"
+    ],
+    "parameters": [],
+    "sources": [
+      "MaterialEditForm.cs"
+    ]
+  },
+  {
+    "key": "sql.2f823d984df91dcd201c1142c19560dc33b36250faba46d0b3b4ae9c9336dabf",
+    "sql": "SELECT a.author_id, CONCAT(np.surname, ' ', np.name, ' ', COALESCE(np.patronymic, '')) as display FROM author a JOIN natural_person np ON a.natperson_id = np.natperson_id",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "materials.view"
+    ],
+    "parameters": [],
+    "sources": [
+      "MaterialEditForm.cs"
+    ]
+  },
+  {
+    "key": "sql.a1b68c30a8f39da2715f06fc98cc54f60f26f558cf55432047aff928552483b7",
+    "sql": "SELECT * FROM materials WHERE material_id = @id",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "materials.view"
+    ],
+    "parameters": [
+      "id"
+    ],
+    "sources": [
+      "MaterialEditForm.cs"
+    ]
+  },
+  {
+    "key": "sql.582f0a5bc7fede5f7dc88088ede26bfb1d0cc9dbeb9abb414c4d04563b42ea22",
+    "sql": "SELECT author_id FROM author_material WHERE material_id = @id",
+    "kind": "Text",
+    "write": false,
+    "permissions": [
+      "materials.view"
+    ],
+    "parameters": [
+      "id"
+    ],
+    "sources": [
+      "MaterialEditForm.cs"
+    ]
+  },
+  {
+    "key": "add_ec_check",
+    "sql": "add_ec_check",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "ec.edit"
+    ],
+    "parameters": [
+      "p_material_id",
+      "p_date_start",
+      "p_date_end",
+      "p_result"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "add_ec_role1",
+    "sql": "add_ec_role1",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "directories.edit"
+    ],
+    "parameters": [
+      "a_natperson_post_id",
+      "b_ec_role_type_id",
+      "c_ec_id",
+      "d_date_start",
+      "e_date_end"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "add_material1",
+    "sql": "add_material1",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "materials.edit"
+    ],
+    "parameters": [
+      "p_type_id",
+      "p_heading",
+      "p_link",
+      "p_date_receipt",
+      "p_date_official",
+      "p_additional_authors",
+      "p_field",
+      "p_jname",
+      "p_pages",
+      "p_fig"
+    ],
+    "internalOnly": true,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "add_material_author",
+    "sql": "add_material_author",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "materials.edit"
+    ],
+    "parameters": [
+      "p_material_id",
+      "p_author_id"
+    ],
+    "internalOnly": true,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "add_role_to_ec_commission",
+    "sql": "add_role_to_ec_commission",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "ec.edit"
+    ],
+    "parameters": [
+      "commission_id",
+      "role_id"
+    ],
+    "internalOnly": true,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "add_role_to_vkek_commission",
+    "sql": "add_role_to_vkek_commission",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "vkek.edit"
+    ],
+    "parameters": [
+      "commission_id",
+      "role_id"
+    ],
+    "internalOnly": true,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "add_vkek_check",
+    "sql": "add_vkek_check",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "vkek.edit"
+    ],
+    "parameters": [
+      "p_material_id",
+      "p_date_start",
+      "p_date_end",
+      "p_result"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "add_vkek_role1",
+    "sql": "add_vkek_role1",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "directories.edit"
+    ],
+    "parameters": [
+      "p_natperson_post_id",
+      "p_role_type_id",
+      "p_vkek_group_id",
+      "p_date_start",
+      "p_date_end"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "clear_ec_commission_roles",
+    "sql": "clear_ec_commission_roles",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "ec.edit"
+    ],
+    "parameters": [
+      "p_commission_id"
+    ],
+    "internalOnly": true,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "clear_material_authors",
+    "sql": "clear_material_authors",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "materials.edit"
+    ],
+    "parameters": [
+      "p_material_id"
+    ],
+    "internalOnly": true,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "clear_vkek_commission_roles",
+    "sql": "clear_vkek_commission_roles",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "vkek.edit"
+    ],
+    "parameters": [
+      "p_commission_id"
+    ],
+    "internalOnly": true,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "create_ec_commission",
+    "sql": "create_ec_commission",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "ec.edit"
+    ],
+    "parameters": [
+      "p_material_id",
+      "p_ec_check_id",
+      "p_ec_section_id",
+      "p_protocol_number",
+      "p_commission_date"
+    ],
+    "internalOnly": true,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "create_vkek_commission",
+    "sql": "create_vkek_commission",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "vkek.edit"
+    ],
+    "parameters": [
+      "p_material_id",
+      "p_vkek_check_id",
+      "p_vkek_group_id",
+      "p_act_number",
+      "p_protocol_number",
+      "p_commission_date"
+    ],
+    "internalOnly": true,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "delete_ec_check",
+    "sql": "delete_ec_check",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "ec.delete"
+    ],
+    "parameters": [
+      "p_check_id"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "delete_ec_commission",
+    "sql": "delete_ec_commission",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "ec.delete"
+    ],
+    "parameters": [
+      "p_id"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "delete_material",
+    "sql": "delete_material",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "materials.delete"
+    ],
+    "parameters": [
+      "a"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "delete_vkek_check",
+    "sql": "delete_vkek_check",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "vkek.delete"
+    ],
+    "parameters": [
+      "p_check_id"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "delete_vkek_commission",
+    "sql": "delete_vkek_commission",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "vkek.delete"
+    ],
+    "parameters": [
+      "p_id"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "get_commissions_for_ec_section1",
+    "sql": "get_commissions_for_ec_section1",
+    "kind": "StoredProcedure",
+    "write": false,
+    "permissions": [
+      "ec.view"
+    ],
+    "parameters": [
+      "a_ec_id"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "get_commissions_for_vkek_group1",
+    "sql": "get_commissions_for_vkek_group1",
+    "kind": "StoredProcedure",
+    "write": false,
+    "permissions": [
+      "vkek.view"
+    ],
+    "parameters": [
+      "a_vkek_id"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "get_ec_checks_by_material",
+    "sql": "get_ec_checks_by_material",
+    "kind": "StoredProcedure",
+    "write": false,
+    "permissions": [
+      "ec.view"
+    ],
+    "parameters": [
+      "p_material_id"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "get_ec_checks_combined",
+    "sql": "get_ec_checks_combined",
+    "kind": "StoredProcedure",
+    "write": false,
+    "permissions": [
+      "ec.view"
+    ],
+    "parameters": [
+      "p_check_id",
+      "p_result",
+      "p_date_start",
+      "p_date_end"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "get_ec_commissions_by_material",
+    "sql": "get_ec_commissions_by_material",
+    "kind": "StoredProcedure",
+    "write": false,
+    "permissions": [
+      "ec.view"
+    ],
+    "parameters": [
+      "p_material_id"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "get_ec_composition_by_date",
+    "sql": "get_ec_composition_by_date",
+    "kind": "StoredProcedure",
+    "write": false,
+    "permissions": [
+      "ec.view"
+    ],
+    "parameters": [
+      "p_commission_id"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "get_full_info_for_ec",
+    "sql": "get_full_info_for_ec",
+    "kind": "StoredProcedure",
+    "write": false,
+    "permissions": [
+      "ec.view"
+    ],
+    "parameters": [],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "get_materials_combined_search",
+    "sql": "get_materials_combined_search",
+    "kind": "StoredProcedure",
+    "write": false,
+    "permissions": [
+      "materials.view"
+    ],
+    "parameters": [
+      "p_material_ids",
+      "p_type_ids",
+      "p_author_ids"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "get_vkek_checks_by_material",
+    "sql": "get_vkek_checks_by_material",
+    "kind": "StoredProcedure",
+    "write": false,
+    "permissions": [
+      "vkek.view"
+    ],
+    "parameters": [
+      "p_material_id"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "get_vkek_checks_combined",
+    "sql": "get_vkek_checks_combined",
+    "kind": "StoredProcedure",
+    "write": false,
+    "permissions": [
+      "vkek.view"
+    ],
+    "parameters": [
+      "p_check_id",
+      "p_result",
+      "p_date_start",
+      "p_date_end"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "get_vkek_commissions_by_material",
+    "sql": "get_vkek_commissions_by_material",
+    "kind": "StoredProcedure",
+    "write": false,
+    "permissions": [
+      "vkek.view"
+    ],
+    "parameters": [
+      "p_material_id"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "get_vkek_composition_by_date",
+    "sql": "get_vkek_composition_by_date",
+    "kind": "StoredProcedure",
+    "write": false,
+    "permissions": [
+      "vkek.view"
+    ],
+    "parameters": [
+      "p_commission_id"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "update_ec_check",
+    "sql": "update_ec_check",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "ec.edit"
+    ],
+    "parameters": [
+      "p_check_id",
+      "p_material_id",
+      "p_date_start",
+      "p_date_end",
+      "p_result"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "update_ec_commission",
+    "sql": "update_ec_commission",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "ec.edit"
+    ],
+    "parameters": [
+      "p_commission_id",
+      "p_material_id",
+      "p_ec_check_id",
+      "p_ec_section_id",
+      "p_protocol_number",
+      "p_date"
+    ],
+    "internalOnly": true,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "update_material",
+    "sql": "update_material",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "materials.edit"
+    ],
+    "parameters": [
+      "p_material_id",
+      "p_type_id",
+      "p_heading",
+      "p_link",
+      "p_date_receipt",
+      "p_date_official",
+      "p_additional_authors",
+      "p_field",
+      "p_jname",
+      "p_pages",
+      "p_fig"
+    ],
+    "internalOnly": true,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "update_vkek_check",
+    "sql": "update_vkek_check",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "vkek.edit"
+    ],
+    "parameters": [
+      "p_check_id",
+      "p_material_id",
+      "p_date_start",
+      "p_date_end",
+      "p_result"
+    ],
+    "internalOnly": false,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "update_vkek_commission",
+    "sql": "update_vkek_commission",
+    "kind": "StoredProcedure",
+    "write": true,
+    "permissions": [
+      "vkek.edit"
+    ],
+    "parameters": [
+      "p_commission_id",
+      "p_material_id",
+      "p_vkek_check_id",
+      "p_vkek_group_id",
+      "p_act_number",
+      "p_protocol_number",
+      "p_date"
+    ],
+    "internalOnly": true,
+    "sources": [
+      "schema.sql"
+    ]
+  },
+  {
+    "key": "sql.188a517bf219c15ef59751130b080eae72a21beb7890be8467480e2a74ffa470",
+    "sql": "UPDATE vkek_control_lists SET list_text = @txt WHERE list_id = @id AND COALESCE(list_text,'') = @expected_text",
+    "kind": "Text",
+    "write": true,
+    "permissions": [
+      "directories.edit"
+    ],
+    "parameters": [
+      "txt",
+      "id",
+      "expected_text"
+    ],
+    "sources": [
+      "DirectoriesForm.cs"
+    ]
+  }
+]
